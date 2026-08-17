@@ -1,0 +1,9 @@
+{
+  "name": "human-review",
+  "description": "Open an HTML file, Markdown file, or localhost page in the browser so the user can edit text directly and leave comments on specific parts, then send all edits and comments back to the agent.",
+  "version": "0.6.1",
+  "author": { "name": "Peter Yang" },
+  "license": "MIT",
+  "keywords": ["review", "feedback", "editing", "browser"],
+  "skills": ["./skills/human-review"]
+}

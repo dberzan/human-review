@@ -1,0 +1,20 @@
+{
+  "name": "human-review",
+  "id": "human-review",
+  "owner": { "name": "dberzan" },
+  "metadata": {
+    "description": "Vendored patched fork of petergyang/human-review, frozen at the vetted commit. Claude manifest added and the skill's npx calls pinned to the installed binary.",
+    "version": "0.6.1"
+  },
+  "plugins": [
+    {
+      "name": "human-review",
+      "source": "./",
+      "description": "Open a draft in the browser for direct editing and commenting, then apply the returned feedback.",
+      "version": "0.6.1",
+      "author": { "name": "Peter Yang" },
+      "keywords": ["review", "feedback", "editing", "browser"],
+      "category": "workflow"
+    }
+  ]
+}
